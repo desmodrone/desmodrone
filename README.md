@@ -6,15 +6,15 @@ Hi there 👋 I'm Erick
 - [Atari](https://atari.com)
 - [THQ](https://www.thqnordic.com)
 
-🤝 I've recently started working with Laurence at [extropy.io](https://github.com/ExtropyIO) as a blockchain engineer and I couldn't be happier about it.
 
+👾 I'm back in the games, currently building [startgame.dev](https//:startgame.dev) to help indie game devs get funding. 
+
+🤝 I've recently worked with Laurence Kirk at [extropy.io](https://github.com/ExtropyIO) as a blockchain engineer and I couldn't be happier about it.
 
 🦀 Diving into the world of Rust, exploring its intricacies and honing my skills, I sometimes write about it [here](https://desmodrone.github.io).
 
-
 📸 I fuel my creative side with my content agency [apexwins.com](https://www.apexwins.com). 
 
-⚡️ Fun fact: The inspiration behind my username actually comes from the desmodromic valve timing system utilized in Ducati motorcycles. So yea, I love motorycles. 
 
 <!--
 **desmodrone/desmodrone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
