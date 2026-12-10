@@ -9,7 +9,7 @@ Hi there 👋 I'm Erick
 
 👾 I'm back in the games, currently building [startgame.dev](https//:startgame.dev) to help indie game devs get funding. 
 
-🤝 I've recently worked with Laurence Kirk at [extropy.io](https://github.com/ExtropyIO) as a blockchain engineer and I couldn't be happier about it.
+🤝 I've recently worked with Laurence Kirk at [extropy.io](https://github.com/ExtropyIO) as a blockchain engineer and I learned so much!
 
 🦀 Diving into the world of Rust, exploring its intricacies and honing my skills, I sometimes write about it [here](https://desmodrone.github.io).
 
