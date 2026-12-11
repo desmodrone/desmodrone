@@ -1,20 +1,18 @@
 Hi there 👋 I'm Erick
 
-🎮 In a previous life I was game producer  that worked at:
+🎮 In a previous life I was a game producer at:
 
 - [Activision](https://www.activision.com)
 - [Atari](https://atari.com)
-- [THQ](https://www.thqnordic.com)
+- [THQ](https://en.wikipedia.org/wiki/THQ)
 
+👾 Currently building [startgame.dev](https://startgame.dev) to help indie game developers get funded (launching soon).
 
-👾 I'm back in the games, currently building [startgame.dev](https//:startgame.dev) to help indie game devs get funding. 
+🤝 Recently worked with Laurence Kirk at [Extropy](https://github.com/ExtropyIO) as a blockchain engineer and auditor. I learned so much!
 
-🤝 I've recently worked with Laurence Kirk at [extropy.io](https://github.com/ExtropyIO) as a blockchain engineer and I learned so much!
+🦀 Diving into Rust and sharpening my skills; I sometimes write about it [here](https://desmodrone.github.io).
 
-🦀 Diving into the world of Rust, exploring its intricacies and honing my skills, I sometimes write about it [here](https://desmodrone.github.io).
-
-📸 I fuel my creative side with my content agency [apexwins.com](https://www.apexwins.com). 
-
+📸 I fuel my creative side with my content agency, [apexwins.com](https://www.apexwins.com).
 
 <!--
 **desmodrone/desmodrone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
