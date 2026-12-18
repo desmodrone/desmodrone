@@ -12,6 +12,6 @@ Hi there 👋 I'm Erick
 
 🤝 Recently worked with Laurence Kirk at [Extropy](https://github.com/ExtropyIO) as a blockchain engineer and auditor. I learned so much!
 
-🦀 Building startgame.dev in Rust and writing about the ride [here](https://desmodrone.github.io).
+🦀 Building whatever I can in Rust and writing about the ride [here](https://desmodrone.github.io).
 
 📸 I fuel my creative side with my content agency, [apexwins.com](https://www.apexwins.com).
